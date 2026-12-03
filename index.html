@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOSTING | Світ технологій</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090d1c;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    padding: 25px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #11182d;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #8b7cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #9c8cff;
+}
+
+.hero {
+    padding: 100px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #171b3c, #38266e, #10172f);
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a18aff;
+}
+
+.hero p {
+    color: #d0d0e8;
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #8065f5;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a18aff;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 70px 10%;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #a18aff;
+    text-align: center;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.card {
+    background: #151d35;
+    padding: 25px;
+    border-radius: 18px;
+    flex: 1 1 220px;
+    border: 1px solid #34365f;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a18aff;
+}
+
+.card h3 {
+    color: #a18aff;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    padding: 10px;
+    margin: 8px 0;
+    background: #151d35;
+    border-radius: 10px;
+}
+
+ul li::before {
+    content: "✦ ";
+    color: #a18aff;
+}
+
+.photo {
+    text-align: center;
+}
+
+.photo img {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 20px;
+    border: 2px solid #8065f5;
+    margin-top: 20px;
+}
+
+.link-section {
+    text-align: center;
+    background: #11182d;
+}
+
+.link-section a {
+    color: #a18aff;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #080b16;
+    color: #858ba5;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HOSTING.</div>
+    <nav>
+        <a href="#about">Про нас</a>
+        <a href="#features">Можливості</a>
+        <a href="#photo">Фото</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>СВІТ <span>ХОСТИНГУ</span></h1>
+    <p>Технології, які допомагають створювати, розвивати та відкривати сайти всьому світу.</p>
+    <a href="#about" class="button">Дізнатися більше</a>
+</div>
+
+<section id="about">
+    <div class="about">
+        <h2>Що таке хостинг?</h2>
+        <p>
+        Хостинг — це послуга, яка дозволяє розміщувати
+        вебсайти в Інтернеті. Завдяки хостингу люди
+        з усього світу можуть переглядати сторінки,
+        користуватися сервісами та знаходити інформацію.
+        </p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🌐 Доступність</h3>
+            <p>Ваш сайт доступний користувачам через Інтернет.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Швидкість</h3>
+            <p>Якісний хостинг допомагає швидко завантажувати сторінки.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Безпека</h3>
+            <p>Сучасні технології допомагають захищати дані сайту.</p>
+        </div>
+    </div>
+</section>
+
+<section id="features">
+    <h2>Переваги хостингу</h2>
+
+    <ul>
+        <li>Зберігання файлів вебсайту</li>
+        <li>Публікація сторінок в Інтернеті</li>
+        <li>Доступ користувачів з різних країн</li>
+        <li>Підтримка роботи вебресурсів</li>
+        <li>Можливість розвитку власного проєкту</li>
+    </ul>
+</section>
+
+<section id="photo" class="photo">
+    <h2>Світ вебтехнологій</h2>
+
+    <p>Саме так виглядає робоче середовище сучасного розробника.</p>
+
+    <img
+    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+    alt="Робоче місце веброзробника">
+</section>
+
+<section class="link-section">
+    <h2>Створи власний сайт!</h2>
+    <p>Хочеш навчитися програмувати та створювати вебсторінки?</p>
+
+    <a href="https://github.com/" target="_blank">
+        Відкрити GitHub →
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 HOSTING. Мій навчальний вебсайт.</p>
+    <p>Створено з ❤️ та HTML + CSS</p>
+</footer>
+
+</body>
+</html>
